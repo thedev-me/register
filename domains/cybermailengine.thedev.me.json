@@ -1,0 +1,13 @@
+{
+  "subdomain": "cybermailengine",
+  "domain": "thedev.me",
+  "email_or_discord": "workingformathandscience@gmail.com",
+  "github_username": "abdulrahman-dogar-web",
+  "description": "AI powered cyber security and email automation platform",
+
+  "records": {
+    "CNAME": ["abdulrahman-dogar-web.github.io"]
+  },
+
+  "proxied": false
+}
