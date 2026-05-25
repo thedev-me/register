@@ -1,0 +1,13 @@
+{
+    "subdomain": "eneskcylmz",
+    "domain": "thedev.me",
+    "email_or_discord": "eneskcylmz01@gmail.com",
+    "github_username": "Kocayilmaz",
+    "description": "Personal developer portfolio with sections for projects, music, 
+  photography, writing, bookmarks, career and contact. Includes an admin editing mode for 
+  content management.
+    "records": {
+      "CNAME": "portfolio-opal-tau-20.vercel.app"
+    },
+    "proxied": false
+  }descriptiona 
