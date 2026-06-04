@@ -1,0 +1,11 @@
+{
+  "subdomain": "maksym",
+  "domain": "thedev.me",
+  "email_or_discord": "maksym@kolotii.com",
+  "github_username": "mkolotii",
+  "description": "Personal developer landing page / portfolio.",
+  "records": {
+    "CNAME": ["mkolotii.github.io"]
+  },
+  "proxied": false
+}
