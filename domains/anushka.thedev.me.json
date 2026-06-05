@@ -1,0 +1,11 @@
+{
+  "subdomain": "anushka",
+  "domain": "thedev.me",
+  "email_or_discord": "anushkadas05das@gmail.com",
+  "github_username": "anushkadas-coder",
+  "description": "Portfolio of Anushka Das",
+  "records": {
+    "CNAME": ["anushkadas-coder.github.io"]
+  },
+  "proxied": false
+}
