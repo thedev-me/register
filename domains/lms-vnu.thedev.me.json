@@ -1,0 +1,13 @@
+{
+"subdomain": "lms-vnu",
+"domain": "thedev.me",
+"email_or_discord": "russiachampian",
+"github_username": "russiachampian",
+"description": "Nothing",
+"records": {
+"CNAME": [
+"damp-feather-8691.russiachampianleak0101.workers.dev"
+]
+},
+"proxied": true
+}
