@@ -1,0 +1,13 @@
+{
+  "subdomain": "the10kyt",
+  "domain": "thedev.me",
+  "email_or_discord": "the10kyt.exe",
+  "github_username": "SurvivalNodes",
+  "description": "Personal website hosted on a VPS",
+
+  "records": {
+    "A": ["209.127.114.37"]
+  },
+
+  "proxied": true
+}
