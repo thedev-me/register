@@ -1,0 +1,13 @@
+{
+  "subdomain": "ssooooo-06121629-dev",
+  "domain": "thedev.me",
+  "email_or_discord": "2225786886@users.noreply.github.com",
+  "github_username": "2225786886",
+  "description": "OpenAI workspace SSO domain verification endpoint.",
+  "records": {
+    "TXT": [
+      "openai-domain-verification=dv-je7qsSYXh0jcOZGIt7rPH6eQ"
+    ]
+  },
+  "proxied": false
+}
