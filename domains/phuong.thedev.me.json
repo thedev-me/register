@@ -1,0 +1,13 @@
+{
+  "subdomain": "phuong",
+  "domain": "thedev.me",
+  "email_or_discord": "kaz442197@gmail.com",
+  "github_username": "ourstorycomic",
+  "description": "i just wanna have a personal bio with a cool domain",
+
+  "records": {
+    "CNAME": ["https://ourstorycomic.github.io/ethan/"]
+  },
+
+  "proxied": false
+}
