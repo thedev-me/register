@@ -1,0 +1,11 @@
+{
+  "subdomain": "bravecc",
+  "domain": "thedev.me",
+  "email_or_discord": "chenweisheng186@gmail.com",
+  "github_username": "ss402414904",
+  "description": "Personal infrastructure domain for VPS-hosted services, APIs, and self-hosted web projects.",
+  "records": {
+    "A": ["45.63.59.48"]
+  },
+  "proxied": true
+}
