@@ -1,0 +1,13 @@
+{
+  "subdomain": "lurix",
+  "domain": "thedev.me",
+  "email_or_discord": "xiao@mathai.cloud",
+  "github_username": "QXIoa",
+  "description": "It will be used for developments including public AI.",
+
+  "records": {
+    "CNAME": ["gabv-dns1.mathai.cloud"]
+  },
+
+  "proxied": false
+}
