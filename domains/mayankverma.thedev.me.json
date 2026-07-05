@@ -1,0 +1,14 @@
+{
+  "subdomain": "mayankverma",
+  "domain": "thedev.me",
+  "email_or_discord": "verma.mayank.dev@gmail.com",
+  "github_username": "Dev-Mayank-Verma",
+  "description": "Personal developer portfolio for Mayank Verma",
+
+  "records": {
+    "CNAME": "a4c4f578cc389d8d.vercel-dns-017.com.",
+    "TXT": ["vc-domain-verify=mayankverma.thedev.me,6e9fee91f4aadb31e6b0"]
+  },
+
+  "proxied": false
+}
