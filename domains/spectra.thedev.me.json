@@ -1,0 +1,11 @@
+{
+  "subdomain": "spectra",
+  "domain": "thedev.me",
+  "email_or_discord": "danial@danialj.com",
+  "github_username": "Danialj0",
+  "description": "Spectra AI - Open-source AI-powered website auditor (Next.js + Prisma). Performs Lighthouse-style technical audits: performance, SEO, security, accessibility.",
+  "records": {
+    "CNAME": "spectra-pro.netlify.app"
+  },
+  "proxied": true
+}
