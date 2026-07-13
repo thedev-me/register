@@ -1,0 +1,13 @@
+{
+  "subdomain": "backon",
+  "domain": "thedev.me",
+  "email_or_discord": "c307lucas@gmail.com",
+  "github_username": "Llucs",
+  "description": "Backon - modern Python retry library website",
+
+  "records": {
+    "CNAME": ["llucs.github.io"]
+  },
+
+  "proxied": true
+}
