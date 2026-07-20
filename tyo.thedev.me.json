@@ -1,0 +1,11 @@
+{
+  "subdomain": "tyo",
+  "domain": "thedev.me",
+  "email_or_discord": "randy.squad45@gmail.com",
+  "github_username": "randyagustyo",
+  "description": "Open WebUI personal AI chat assistant",
+  "records": {
+    "A": ["43.157.204.217"]
+  },
+  "proxied": false
+}
