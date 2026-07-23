@@ -1,0 +1,11 @@
+{
+  "subdomain": "yamdut",
+  "domain": "thedev.me",
+  "email_or_discord": "kartik23-ai",
+  "github_username": "kartik23-ai",
+  "description": "Yamdut Aero Messenger Bot Website",
+  "records": {
+    "CNAME": ["aero-bot-aero-bot.hf.space"]
+  },
+  "proxied": false
+}
