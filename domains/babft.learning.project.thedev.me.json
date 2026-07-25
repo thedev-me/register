@@ -1,0 +1,16 @@
+{
+  "subdomain": "babft.learning.project",
+  "domain": "thedev.me",
+  "email_or_discord": "johsua092@gmail.com",
+  "github_username": "johsua092-ui",
+  "description": "BABFT Learning Project is an educational platform designed to help beginners learn and understand logic gates and basic mechanical systems through interactive and easy-to-understand content.",
+  "records": {
+    "A": [],
+    "AAAA": [],
+    "CNAME": ["babftss.vercel.app"],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "proxied": true
+}
