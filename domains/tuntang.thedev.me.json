@@ -1,0 +1,11 @@
+{
+  "subdomain": "tuntang",
+  "domain": "thedev.me",
+  "email_or_discord": "tuntang@tencent.com",
+  "github_username": "tuntang",
+  "description": "Personal AI knowledge platform - columns, research, articles, books, benchmarks, playground tools",
+  "records": {
+    "A": ["118.89.49.196"]
+  },
+  "proxied": true
+}
