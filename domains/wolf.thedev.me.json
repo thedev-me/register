@@ -1,0 +1,11 @@
+{
+  "subdomain": "wolf",
+  "domain": "thedev.me",
+  "github_username": "Artem208442",
+  "email_or_discord": "Artem208442@users.noreply.github.com",
+  "description": "OpenCode free AI proxy",
+  "records": {
+    "CNAME": ["5044b3fb-0928-45db-88f3-1303d5e7fb5c.cfargotunnel.com"]
+  },
+  "proxied": false
+}
