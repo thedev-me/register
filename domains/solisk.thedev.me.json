@@ -1,0 +1,11 @@
+{
+  "subdomain": "solisk",
+  "domain": "thedev.me",
+  "email_or_discord": "kyzenfr2@gmail.com",
+  "github_username": "Kyzenkms",
+  "description": "PC Control MCP relay",
+  "records": {
+    "A": ["103.165.11.129"]
+  },
+  "proxied": true
+}
