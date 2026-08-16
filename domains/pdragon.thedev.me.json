@@ -1,0 +1,13 @@
+{
+  "subdomain": "pdragon",
+  "domain": "thedev.me",
+  "email_or_discord": "js062015@gmail.com",
+  "github_username": "PooRiA-KM",
+  "description": "A brief description of the purpose of the subdomain",
+
+  "records": {
+    "CNAME": ["hub.socketmarket.shop"]
+  },
+
+  "proxied": true
+}
