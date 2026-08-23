@@ -1,0 +1,15 @@
+{
+  "subdomain": "developer6087",
+  "domain": "thedev.me",
+  "public_email": "caelustry@gmail.com",
+  "github_username": "developer6087",
+  "description": "for my personal portfolio",
+
+ "records": {
+    "CNAME": [
+      "developer6087.github.io"
+    ]
+  },
+
+  "proxied": true
+}
