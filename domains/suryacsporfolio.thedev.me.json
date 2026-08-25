@@ -1,0 +1,14 @@
+{
+  "subdomain": "suryacs",
+  "domain": "thedev.me",
+  "email_or_discord": "cssurya2006@gmail.com",
+  "github_username": "Surya200622",
+  "description": "Personal developer portfolio to showcase my open-source projects, technical skills, and software development work.",
+
+  "records": {
+    "CNAME": ["e8d14bc4600929bc.vercel-dns-017.com"],
+    "TXT":   ["vc-domain-verify=suryacs.thedev.me,10ea1606a8e9ad55e570"]
+  },
+
+  "proxied": false
+}
