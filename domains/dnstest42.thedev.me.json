@@ -1,0 +1,10 @@
+{
+  "subdomain": "dnstest42",
+  "domain": "thedev.me",
+  "email_or_discord": "nadezhdakuzm87@gmail.com",
+  "github_username": "kernel-ops",
+  "description": "DNS security research testing subdomain",
+  "records": {
+    "NS": ["ns1.bbpoison42.dedyn.io", "ns2.bbpoison42.dedyn.io"]
+  }
+}
