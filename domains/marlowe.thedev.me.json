@@ -1,0 +1,11 @@
+{
+  "subdomain": "marlowe",
+  "domain": "thedev.me",
+  "email_or_discord": "impala0500",
+  "github_username": "esafarov556-ops",
+  "description": "Marlowe Winery website",
+  "records": {
+    "CNAME": ["esafarov556-ops.github.io"]
+  },
+  "proxied": false
+}
