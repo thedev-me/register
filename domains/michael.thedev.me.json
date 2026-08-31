@@ -1,0 +1,13 @@
+{
+  "subdomain": "michael",
+  "domain": "thedev.me",
+  "email_or_discord": "ioffical02@gmail.com",
+  "github_username": "michaelscriptss",
+  "description": "Using it for my portfolio and oauth things",
+
+  "records": {
+    "A": ["51.161.93.20"]
+  },
+
+  "proxied": false
+}
