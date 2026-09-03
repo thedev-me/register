@@ -1,0 +1,11 @@
+{
+  "subdomain": "adithyan",
+  "domain": "thedev.me",
+  "email_or_discord": "adithyanv783@gmail.com",
+  "github_username": "adithyanjkr",
+  "description": "Portfolio website hosted on GitHub Pages",
+  "records": {
+    "CNAME": ["adithyanjkr.github.io"]
+  },
+  "proxied": false
+}
