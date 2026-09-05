@@ -1,0 +1,11 @@
+{
+  "subdomain": "dkh",
+  "domain": "thedev.me",
+  "email_or_discord": "dzykhdra@gmail.com",
+  "github_username": "KhangHo-RTX",
+  "description": "Personal portfolio website",
+  "records": {
+    "CNAME": ["dk-tau-six.vercel.app"]
+  },
+  "proxied": false
+}
