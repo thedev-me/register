@@ -1,0 +1,13 @@
+{
+  "subdomain": "ristruct",
+  "domain": "thedev.me",
+  "email_or_discord": "huvgsx7466@gmail.com",
+  "github_username": "ristruct",
+  "description": "Landing page and small e-commerce store.",
+
+  "records": {
+    "CNAME": ["ristruct.pages.dev"]
+  },
+
+  "proxied": true
+}
