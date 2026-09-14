@@ -6,7 +6,7 @@
   "description": "Landing page and small e-commerce store.",
 
   "records": {
-    "CNAME": ["ristruct.pages.dev"]
+    "CNAME": ["th.ristruct.workers.dev"]
   },
 
   "proxied": true
